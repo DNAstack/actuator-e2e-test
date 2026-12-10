@@ -1,6 +1,6 @@
 steps:
   - id: setup
-    name: 'gcr.io/cloud-builders/gcloud'
+    name: 'gcr.io/cloud-builders/gcloud@sha256:73f618cffe56798254c666f1cb5a1db61a59905ce86fef940f64060e1644588a'
     entrypoint: 'bash'
     args:
       - '-e'
@@ -31,7 +31,7 @@ steps:
         path: /root
 
   - id: get_full_history
-    name: 'gcr.io/cloud-builders/git'
+    name: 'gcr.io/cloud-builders/git@sha256:24a9f05817570866930e7dc32a13c90e497d947396459683cbdf118b06cd2118'
     args:
       - clone
       - ${_SOURCE_SSH_URL}/${REPO_NAME}
